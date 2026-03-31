@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ServletGradle.main:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/ServletGradle_main_jar</output-path>
+    <root id="archive" name="ServletGradle.main.jar">
+      <element id="library" level="project" name="Gradle: jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:3.0.0" />
+    </root>
+  </artifact>
+</component>
